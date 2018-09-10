@@ -12,7 +12,7 @@ cd C:/Users/$USERNAME/AppData/Local/Programs/Python/Python37
 4. Run the following command:
 ```bash
 ./python.exe -mpip install matplotlib
-'''
+```
 
 ### 2. Install Julia and RoboPuzzle
 1. Install Julia 1.0 [[LINK]](https://julialang-s3.julialang.org/bin/winnt/x64/1.0/julia-1.0.0-win64.exe)
