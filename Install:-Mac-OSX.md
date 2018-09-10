@@ -15,4 +15,4 @@ Pkg.add(PackageSpec(url="https://github.com/scottiealexander/RoboPuzzle.jl.git")
 import RoboPuzzle
 ```
 
-5. That should finish the installation!
+5. That command might take a pretty long time, but once it'd done the installation should be complete!
