@@ -17,7 +17,7 @@ cd C:/Users/$USERNAME/AppData/Local/Programs/Python/Python37
 ### 2. Install Julia and RoboPuzzle
 1. Install Julia 1.0 [[LINK]](https://julialang-s3.julialang.org/bin/winnt/x64/1.0/julia-1.0.0-win64.exe)
 
-2. Launch Julia (hint: type **julia** into the Windows/Cortana search bar to fine the application launcher)
+2. Launch Julia (hint: type **julia** into the Windows/Cortana search bar to find the application launcher)
 
 3. Run the following commands (copy and paste each line, then press [ENTER] to run, to paste you might have to right click within the window and select "Paste")
 ```julia
