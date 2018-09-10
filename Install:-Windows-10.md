@@ -1,0 +1,33 @@
+To install RoboPuzzle on Windows 10 please follow the following steps:
+
+### 1. Install Python and Matplotlib
+1. Install Python 3.7 [[LINK]](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe)
+
+2. Launch PowerShell
+
+3. Change directory (`cd`) to the location of the python executable, i.e.:
+```bash
+cd C:/Users/$USERNAME/AppData/Local/Programs/Python/Python37
+```
+4. Run the following command:
+```bash
+./python.exe -mpip install matplotlib
+'''
+
+### 2. Install Julia and RoboPuzzle
+1. Install Julia 1.0 [[LINK]](https://julialang-s3.julialang.org/bin/winnt/x64/1.0/julia-1.0.0-win64.exe)
+
+2. Launch Julia (hint: type **julia** into the Windows/Cortana search bar to fine the application launcher)
+
+3. Run the following commands (copy and paste each line, then press [ENTER] to run, to paste you might have to right click within the window and select "Paste")
+```julia
+using Pkg
+Pkg.add(PackageSpec(url="https://github.com/scottiealexander/RoboPuzzle.jl.git"))
+```
+
+4. That command should take a little while to complete. Once it is done, run the following command:
+```julia
+import RoboPuzzle
+```
+
+5. That command might take a pretty long time, but once it'd done the installation should be complete!
