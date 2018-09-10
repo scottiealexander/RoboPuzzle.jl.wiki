@@ -3,7 +3,7 @@ To install RoboPuzzle on Windows 10 please follow the following steps:
 ### 1. Install Python and Matplotlib
 1. Install Python 3.7 [[LINK]](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe)
 
-2. Launch PowerShell
+2. Launch PowerShell (hint: type **powershell** into the Windows/Cortana search bar to find the application launcher)
 
 3. run the following commands (copy-and-paste the first line into PowerShell then press enter, then do the same for the next line):
 ```bash
