@@ -30,3 +30,26 @@ import RoboPuzzle
 ```
 
 5. That command might take a pretty long time, but once it'd done the installation should be complete!
+
+## Problems?
+If you get an error that **matplotlib can't be found** (or something like that), launch Julia and copy-paste the following code section (the whole thing) and press [ENTER]:
+
+```julia
+ENV["PYTHON"] = joinpath(homedir(), "AppData", "Local", "Programs", "Python", "Python37", "python.exe")
+if isfile(ENV["PYTHON"])
+    using Pkg
+    Pkg.build("PyCall")
+    Pkg.build("PyPlot")
+    Pkg.build("RoboPuzzle")
+else
+    error("Failed to locate PYTHON")
+end
+```
+If you get an error saying **Failed to locate PYTHON** please check the location at which python was installed. Launch Python3.7 (which you installed in step 1, you can use the Cortana search feature) and run the following commands:
+```python
+import sys
+print(sys.executable)
+``` 
+Please email me and include the file path printed by the above code.
+
+Good luck!
