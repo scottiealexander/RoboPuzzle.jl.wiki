@@ -19,6 +19,7 @@ cd ~/AppData/Local/Programs/Python/Python37
 
 3. Run the following commands (copy and paste each line, then press [ENTER] to run, to paste you might have to right click within the window and select "Paste")
 ```julia
+ENV["PYTHON"] = joinpath(homedir(), "AppData", "Local", "Programs", "Python", "Python37", "python.exe")
 using Pkg
 Pkg.add(PackageSpec(url="https://github.com/scottiealexander/RoboPuzzle.jl.git"))
 ```
