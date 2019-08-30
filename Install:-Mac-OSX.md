@@ -1,6 +1,6 @@
 To install RoboPuzzle on Mac OSX please follow the following steps:
 
-1. Install Julia 1.0 [[LINK]](https://julialang-s3.julialang.org/bin/mac/x64/1.0/julia-1.0.0-mac64.dmg)
+1. Install Julia 1.2 [[LINK]](https://julialang-s3.julialang.org/bin/mac/x64/1.2/julia-1.2.0-mac64.dmg)
 
 2. Launch Julia (hint: use Cmd-Space then type **julia** and hit [ENTER])
 
