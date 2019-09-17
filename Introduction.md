@@ -20,3 +20,10 @@ green()   # check if the square the player is currently on is green
 red()     # same as above, but for red
 blue()    # save as above, but for blue
 ```
+
+### Editor shortcuts
+* **Ctrl+L**: load a level (type the level number, 1-8)
+* **Ctrl+X**: execute the current program
+* **Ctrl+S**: save the current program
+* **Ctrl+R**: reset the board
+* **Ctrl+O**: open a level / board for editing
